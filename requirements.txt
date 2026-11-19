@@ -1,0 +1,7 @@
+Flask
+Flask-Limiter
+mysql-connector-python
+python-dotenv
+openai
+razorpay
+requests
